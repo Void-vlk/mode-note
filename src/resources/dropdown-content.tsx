@@ -65,7 +65,7 @@ export const getMenuContent = (instrument: Instruments): MenuContent[] => {
   if (instrument === Instruments.Keys) {
     // Exclude tuning and scale position for keyboard
     return MENU_CONTENT.filter(
-      (item) => item.id !== "tuning" && item.id !== "positions"
+      (item) => item.id !== "tuning" && item.id !== "positions",
     );
   }
   return MENU_CONTENT;
